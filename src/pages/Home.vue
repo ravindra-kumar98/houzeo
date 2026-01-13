@@ -1,5 +1,6 @@
 <script setup>
 import { ref } from "vue";
+import { Map } from 'lucide-vue-next';
 import Header from "../components/Header.vue";
 import FilterBar from "../components/FilterBar.vue";
 import MapView from "../components/MapView.vue";
@@ -193,7 +194,7 @@ const properties = [
 
                         <!-- Left -->
                         <div>
-                            <h1 class="text-xl font-semibold text-gray-900">
+                            <h1 class="sm:text-xl xs:text-sm font-semibold text-gray-900">
                                 Austin, TX real estate & homes for sale
                             </h1>
                             <p class="text-sm text-gray-500 mt-1">
@@ -202,7 +203,7 @@ const properties = [
                         </div>
 
                         <!-- Right: Sort Dropdown (UI only) -->
-                        <div class="relative text-sm">
+                        <div class="relative text-sm ms-3">
                             <div class="flex items-center gap-2 text-gray-600 min-w-[160px]">
                                 <span>Sort by:</span>
 
@@ -233,7 +234,7 @@ const properties = [
                             </div>
                         </div>
                     </div>
-                    <div class="grid sm:grid-cols-2 gap-3">
+                    <div class="grid sm:grid-cols-2 gap-6">
                         <PropertyCard v-for="property in properties" :key="property.id" v-bind="property"
                             :isActive="activePropertyId === property.id" @select="activePropertyId = property.id" />
                     </div>
@@ -242,4 +243,5 @@ const properties = [
             </div>
         </main>
     </div>
+    <button class="bg-[#0B5AA5] text-white fixed lg:hidden left-1/2 -translate-x-1/2 bottom-[20px] z-[9999] whitespace-nowrap min-w flex items-center text-lg px-5 py-3 rounded-full">Map <span class="ms-2"><Map /></span></button>
 </template>

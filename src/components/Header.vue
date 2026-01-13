@@ -40,8 +40,9 @@
           class="h-8 w-auto"
         />
   
-        <!-- Desktop Navigation -->
-        <nav class="hidden lg:flex items-center xl:gap-6 lg:gap-3">
+        <div class="lg:flex-1 lg:flex lg:justify-end lg:items-center hidden">
+          <!-- Desktop Navigation -->
+        <nav class="lg:flex items-center xl:gap-6 lg:gap-2 xl:me-5 me-3">
           <div
             v-for="item in navItems"
             :key="item.label"
@@ -76,7 +77,7 @@
               class="absolute left-0 top-full mt-2 w-48 bg-white
                      border border-gray-200 rounded-md shadow-lg
                      opacity-0 invisible group-hover:opacity-100
-                     group-hover:visible transition-all duration-150 z-50"
+                     group-hover:visible transition-all duration-150 z-[99]"
             >
               <ul class="py-2">
                 <li v-for="sub in ['Option 1', 'Option 2', 'Option 3']" :key="sub">
@@ -95,7 +96,7 @@
   
         <!-- Desktop Right Section -->
         <div class="hidden lg:flex items-center gap-4">
-          <div class="text-right text-xs text-gray-600 leading-tight">
+          <div class="text-right text-xs text-gray-600 leading-tight xl:me-3">
             <div class="font-medium text-gray-800">(844) 448-0110</div>
             <div class="text-gray-400">
               9am to 6pm CST, Mon–Sat
@@ -105,11 +106,12 @@
           <a
             href="#"
             class="bg-[#0B5AA5] text-white xl:text-sm text-xs font-medium
-                   xl:px-4 xl:py-2 px-2 py-1 rounded-lg
+                   xl:px-4 xl:py-2 px-3 py-2 rounded-lg
                    hover:bg-[#094f90] transition-colors"
           >
             Start Free Listing
           </a>
+        </div>
         </div>
   
         <!-- Mobile User Icon -->
